@@ -36,7 +36,7 @@ fn main() {
     }
     println!("¿Quedan vasos? {}", vasos.is_empty());
 
-    // 3. Pedidos (HashTable)
+    // Pedidos (HashTable)
     println!("\n--- Tabla hash de pedidos (HashTable) ---");
     let mut pedidos = HashTable::new();
     pedidos.put(1, "Café americano");
